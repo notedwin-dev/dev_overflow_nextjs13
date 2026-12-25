@@ -1,3 +1,7 @@
+# DevOverflow
+
+A Stack Overflow-inspired Q&A replica built with Next.js 13 to explore how the platform works behind the scenes. Built by [Edwin Ng](https://notedwin.dev).
+
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
